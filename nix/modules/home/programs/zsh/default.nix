@@ -37,6 +37,8 @@ in
 
     sessionVariables = {
       LANG = "ja_JP.UTF-8";
+      T3CODE_TELEMETRY_ENABLED = "false";
+      T3CODE_OTEL_SDK_DISABLED = "true";
     };
 
     profileExtra = ''
