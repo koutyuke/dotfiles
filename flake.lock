@@ -272,11 +272,11 @@
     "koutyuke-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1793861904,
-        "narHash": "sha256-6SKaNECW/ocPvUZicmolZZ31wUIFOawmA5yxgEaXEM8=",
+        "lastModified": 1795969400,
+        "narHash": "sha256-XtKj2yvgDkiUleS3nbicOAq36SVoKbVFMWNm+0HNpfs=",
         "owner": "koutyuke",
         "repo": "skills",
-        "rev": "83c6225c6ef44a95d80117cb773e0bb11f9a1e20",
+        "rev": "57dde99f529e792f00d67118f8e92a9cd7a5f40b",
         "type": "github"
       },
       "original": {

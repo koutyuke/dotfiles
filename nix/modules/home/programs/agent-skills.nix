@@ -17,6 +17,7 @@
     };
 
     skills.enable = [
+      "agent-team"
       "docs-that-work"
       "drill-me"
       "i-cant-decide"
