@@ -7,6 +7,10 @@
       extraFlags = [ "--force-cleanup" ];
     };
 
+    taps = [
+      "koutyuke/tap"
+    ];
+
     casks = [
       "1password"
       "alt-tab"
@@ -26,6 +30,7 @@
       "jordanbaird-ice@beta"
       "karabiner-elements"
       "keyboardcleantool"
+      "koutyuke/tap/capsaicin"
       "monitorcontrol"
       "mos"
       "nani"
