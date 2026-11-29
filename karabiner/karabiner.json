@@ -294,6 +294,7 @@
                 {
                     "identifiers": { "is_keyboard": true },
                     "ignore": false,
+                    "manipulate_caps_lock_led": false,
                     "simple_modifications": [
                         {
                             "from": { "apple_vendor_top_case_key_code": "keyboard_fn" },
