@@ -24,13 +24,17 @@
         "yomiyasu"
       ];
       explicit = {
-        grill-me = {
-          from = "mattpocock";
-          path = "productivity/grill-me";
-        };
         grilling = {
           from = "mattpocock";
           path = "productivity/grilling";
+        };
+        grill-with-docs = {
+          from = "mattpocock";
+          path = "engineering/grill-with-docs";
+        };
+        domain-modeling = {
+          from = "mattpocock";
+          path = "engineering/domain-modeling";
         };
         empirical-prompt-tuning = {
           from = "mizchi";
