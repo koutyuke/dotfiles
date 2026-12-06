@@ -15,7 +15,6 @@
       "1password"
       "alt-tab"
       "appcleaner"
-      "arc"
       "azookey"
       "canva"
       "chatgpt"
@@ -41,6 +40,7 @@
       "spotify"
       "t3-code"
       "the-unarchiver"
+      "thebrowsercompany-dia"
       "zed"
       "zoom"
     ];
