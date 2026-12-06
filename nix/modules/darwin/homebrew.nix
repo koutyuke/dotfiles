@@ -46,7 +46,10 @@
     ];
 
     masApps = {
-
+      "1Password for Safari" = 1569813296;
+      "Amphetamine" = 937984704;
+      "Dropover" = 1355679052;
+      "Magnet" = 441258766;
     };
   };
 }
