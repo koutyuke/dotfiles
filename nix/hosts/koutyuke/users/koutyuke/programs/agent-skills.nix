@@ -24,14 +24,6 @@
         "yomiyasu"
       ];
       explicit = {
-        grilling = {
-          from = "mattpocock";
-          path = "productivity/grilling";
-        };
-        grill-with-docs = {
-          from = "mattpocock";
-          path = "engineering/grill-with-docs";
-        };
         domain-modeling = {
           from = "mattpocock";
           path = "engineering/domain-modeling";
