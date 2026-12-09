@@ -60,7 +60,7 @@ flake.nix
 | `nix/overlays/`                | nixpkgs の既存パッケージをやむを得ず補正する場所        |
 | `nvim/`                        | Neovim の Lua 設定と `lazy-lock.json`                   |
 | `karabiner/`                   | Karabiner の設定本体                                    |
-| `agents/`                      | エージェント設定とローカル Skill                        |
+| `agents/`                      | エージェント共通の指示と Claude Code の補助ファイル     |
 
 ホスト名と主な差分は次のとおり。
 
@@ -81,7 +81,7 @@ flake.nix
 ### Home Manager とユーザー設定
 
 - 全ホスト共通のユーザー設定は `nix/modules/home/` に置く。
-- ホスト固有のユーザーパッケージ、Git identity、プロジェクトルートは対象ホストの `users/koutyuke/home.nix` に置く。
+- ホスト固有のユーザーパッケージ、Git identity、プロジェクトルートは対象ホストの `users/koutyuke/home.nix`、またはそこから import する `programs/` のモジュールに置く。
 - Home Manager に `programs.<tool>` モジュールがある場合はそれを使う。同じツールを `home.packages` に重複追加しない。
 - 共通 CLI は `nix/modules/home/packages.nix`、プログラムごとの設定は `nix/modules/home/programs/` に置く。
 - 新しい Home Manager モジュールを追加したら、対応する `default.nix` の `imports` に登録する。
@@ -106,7 +106,7 @@ flake.nix
 - Neovim の activation は、既存の `~/.config/nvim` が実ディレクトリの場合に削除してからリンクする。反映前に必要な設定をリポジトリへ移すか、明示的に退避する。
 - Karabiner の変更は `karabiner/karabiner.json` に置く。Home Manager の activation が `~/.config/karabiner` 全体をリポジトリへリンクする。
 - Karabiner の activation は既存の実ディレクトリを削除せずエラーにする。手動で退避してから再実行する。
-- 個人 Skill と外部 Skill は、`flake.nix` の入力を `nix/modules/home/programs/agent-skills.nix` で宣言的に配布する。Skill の追加・削除時は対象ソースの `SKILL.md` と `enableAll`/`enable` の有効化条件を確認する。
+- Skill は `flake.nix` の入力から宣言的に配布する。全ホスト共通の個人 Skill は `nix/modules/home/programs/agent-skills.nix`、外部 Skill は業務環境に入れられないため個人用ホストの `nix/hosts/koutyuke/users/koutyuke/programs/agent-skills.nix` で有効にする。Skill の追加・削除時は対象ソースの `SKILL.md` と `enableAll`/`enable` の有効化条件を確認する。
 
 ## 変更と検証の手順
 

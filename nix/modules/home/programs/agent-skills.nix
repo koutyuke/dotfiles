@@ -5,7 +5,7 @@
   ];
 
   # 業務環境では個人 Skill 以外を入れられないため、共通には koutyuke-skills だけを置く。
-  # 外部 Skill はホストごとの home.nix で追加する。
+  # 外部 Skill はホストごとの users/koutyuke/programs/agent-skills.nix で追加する。
   programs.agent-skills = {
     enable = true;
 
