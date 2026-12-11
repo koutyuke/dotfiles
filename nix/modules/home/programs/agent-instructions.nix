@@ -8,6 +8,10 @@ let
     path = ../../../../agents/instructions/BASE.md;
     headingStrategy = "drop";
   };
+  JAPANESE = {
+    path = ../../../../agents/instructions/JAPANESE.md;
+    headingStrategy = "drop";
+  };
   TOOLS = {
     path = ../../../../agents/instructions/TOOLS.md;
     headingStrategy = "drop";
@@ -26,6 +30,7 @@ in
     enable = true;
     sources = [
       BASE
+      JAPANESE
       YOUR_CODE_IS_SO_FAT
       TOOLS
     ];
