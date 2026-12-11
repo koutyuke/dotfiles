@@ -267,11 +267,11 @@
     "koutyuke-skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1795969400,
-        "narHash": "sha256-XtKj2yvgDkiUleS3nbicOAq36SVoKbVFMWNm+0HNpfs=",
+        "lastModified": 1797007408,
+        "narHash": "sha256-udYV5tEmiwqi2BS3HV6kOpH4csCBo9YWnyP4ljoRv1w=",
         "owner": "koutyuke",
         "repo": "skills",
-        "rev": "57dde99f529e792f00d67118f8e92a9cd7a5f40b",
+        "rev": "535bd66c0114839da8a76be1002098f7ead08fbc",
         "type": "github"
       },
       "original": {
@@ -513,8 +513,7 @@
         "nixpkgs": "nixpkgs_4",
         "nixpkgs-uv": "nixpkgs-uv",
         "systems": "systems_2",
-        "treefmt-nix": "treefmt-nix",
-        "yomiyasu-skills": "yomiyasu-skills"
+        "treefmt-nix": "treefmt-nix"
       }
     },
     "systems": {
@@ -564,22 +563,6 @@
       "original": {
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "type": "github"
-      }
-    },
-    "yomiyasu-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794968111,
-        "narHash": "sha256-9S44h2456IYZK0hJhSx5h29UAXjoGCWW3MOkrHEBx3I=",
-        "owner": "nanaism",
-        "repo": "yomiyasu",
-        "rev": "3042154ee537c1b7093eefed00a97b40aae9446d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nanaism",
-        "repo": "yomiyasu",
         "type": "github"
       }
     }

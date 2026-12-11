@@ -13,14 +13,19 @@
       koutyuke = {
         input = "koutyuke-skills";
         subdir = "skills";
+        filter.maxDepth = 1;
       };
     };
 
     skills.enable = [
       "agent-team"
-      "docs-that-work"
       "drill-me"
       "i-cant-decide"
+      "the-diagram"
+      "the-japanese"
+      "the-ui-animation"
+      "the-ui-design"
+      "the-worktree"
     ];
 
     targets = {
