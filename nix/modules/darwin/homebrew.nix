@@ -19,6 +19,7 @@
     casks = [
       "1password"
       "alt-tab"
+      "antigravity"
       "appcleaner"
       "ardia"
       "azookey"
@@ -43,10 +44,11 @@
       "notunes"
       "postman"
       "raycast"
+      "rex-app"
       "spotify"
       "t3-code"
+      "tailscale-app"
       "the-unarchiver"
-      "thebrowsercompany-dia"
       "zed"
       "zoom"
     ];

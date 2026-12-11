@@ -41,6 +41,7 @@
       "microsoft-teams"
       "orbstack"
       "pronotes"
+      "thebrowsercompany-dia"
       "typora"
     ];
     masApps = {
