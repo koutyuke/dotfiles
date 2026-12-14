@@ -31,10 +31,9 @@
       }
     ];
     casks = [
+      "arc"
       "intellij-idea"
       "jetbrains-toolbox"
-      "orbstack"
-      "pronotes"
       "stats"
     ];
     masApps = {

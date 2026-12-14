@@ -33,14 +33,18 @@
     ];
     casks = [
       "aldente"
+      "antigravity"
       "aws-vpn-client"
+      "canva"
       "cleanmymac"
       "coconutbattery"
       "discord"
       "istat-menus"
+      "nani"
+      "notion"
       "microsoft-teams"
-      "orbstack"
-      "pronotes"
+      "t3-code"
+      "tailscale-app"
       "thebrowsercompany-dia"
       "typora"
     ];
@@ -51,7 +55,6 @@
       "Microsoft Word" = 462054704;
       # "Numbers" = 409203825;
       # "Pages" = 409201541;
-      "Prime Video" = 545519333;
       "RocketSim for Xcode Simulator" = 1504940162;
       "Xcode" = 497799835;
     };
