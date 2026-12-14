@@ -7,20 +7,6 @@
       "$schema" = "https://opencode.ai/config.json";
       plugins = [ "oh-my-opencode-slim@2.2.25" ];
       mcp.servers = {
-        context7 = {
-          type = "remote";
-          url = "https://mcp.context7.com/mcp";
-          headers.CONTEXT7_API_KEY = "{env:CONTEXT7_API_KEY}";
-        };
-        serena = {
-          type = "local";
-          command = [
-            "serena"
-            "start-mcp-server"
-            "--context=ide"
-            "--project-from-cwd"
-          ];
-        };
         playwright = {
           type = "local";
           command = [
